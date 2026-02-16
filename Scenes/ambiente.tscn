@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cojikgo044wop"]
+
+[ext_resource type="Texture2D" uid="uid://d3nit432u04i8" path="res://sprites/Background.png" id="1_chq8o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chq8o"]
+size = Vector2(20, 480)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3umbc"]
+size = Vector2(680, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ylub"]
+size = Vector2(680, 26)
+
+[node name="Ambiente" type="Node2D" unique_id=1918847959]
+
+[node name="Plano de Fundo" type="Sprite2D" parent="." unique_id=1249143360]
+position = Vector2(-1, 1)
+texture = ExtResource("1_chq8o")
+centered = false
+
+[node name="Barreira Esquerda" type="StaticBody2D" parent="." unique_id=1519168611]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Esquerda" unique_id=1135748052]
+position = Vector2(-11, 241)
+shape = SubResource("RectangleShape2D_chq8o")
+
+[node name="Barreira Direita" type="StaticBody2D" parent="." unique_id=1121663294]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Direita" unique_id=652241707]
+position = Vector2(649, 241)
+shape = SubResource("RectangleShape2D_chq8o")
+
+[node name="Barreira Topo" type="StaticBody2D" parent="." unique_id=537025041]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Topo" unique_id=831645592]
+position = Vector2(319, -9)
+shape = SubResource("RectangleShape2D_3umbc")
+
+[node name="Zona Perigo" type="Area2D" parent="." unique_id=102058015]
+position = Vector2(13, 497)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Zona Perigo" unique_id=1350479385]
+position = Vector2(306, -3)
+shape = SubResource("RectangleShape2D_2ylub")
+debug_color = Color(0.96433884, 0.17063543, 0.22314301, 0.41960785)
