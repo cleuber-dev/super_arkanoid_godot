@@ -5,7 +5,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gb5kq"]
 size = Vector2(80, 24)
 
-[node name="StaticBody2D" type="StaticBody2D" unique_id=1002430381]
+[node name="Bloco" type="StaticBody2D" unique_id=1002430381]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2001817264]
 texture = ExtResource("1_mtu4g")
