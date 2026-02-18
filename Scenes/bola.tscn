@@ -8,7 +8,7 @@ radius = 12.369317
 [node name="Bola" type="CharacterBody2D" unique_id=382259891]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1107398730]
-position = Vector2(324, 340)
+position = Vector2(320, 340)
 texture = ExtResource("1_17s4t")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=814013336]

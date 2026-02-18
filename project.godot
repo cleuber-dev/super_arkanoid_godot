@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Super Arkanoid"
-run/main_scene="uid://cojikgo044wop"
+run/main_scene="uid://qqg25ocut56h"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
