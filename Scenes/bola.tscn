@@ -1,15 +1,18 @@
 [gd_scene format=3 uid="uid://dfimeoib67j2b"]
 
+[ext_resource type="Script" uid="uid://diuhygs72uoi6" path="res://scripts/bola.gd" id="1_5mbwn"]
 [ext_resource type="Texture2D" uid="uid://dghieind88q2k" path="res://sprites/Ball.png" id="1_17s4t"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_5mbwn"]
 radius = 12.369317
 
 [node name="Bola" type="CharacterBody2D" unique_id=382259891]
+script = ExtResource("1_5mbwn")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1107398730]
 position = Vector2(320, 340)
 texture = ExtResource("1_17s4t")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=814013336]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=814013336]
+position = Vector2(320, 340)
 shape = SubResource("CircleShape2D_5mbwn")
