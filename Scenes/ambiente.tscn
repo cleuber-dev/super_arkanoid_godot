@@ -19,18 +19,24 @@ texture = ExtResource("1_chq8o")
 centered = false
 
 [node name="Barreira Esquerda" type="StaticBody2D" parent="." unique_id=1519168611]
+collision_layer = 32
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Esquerda" unique_id=1135748052]
 position = Vector2(-11, 241)
 shape = SubResource("RectangleShape2D_chq8o")
 
 [node name="Barreira Direita" type="StaticBody2D" parent="." unique_id=1121663294]
+collision_layer = 32
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Direita" unique_id=652241707]
 position = Vector2(649, 241)
 shape = SubResource("RectangleShape2D_chq8o")
 
 [node name="Barreira Topo" type="StaticBody2D" parent="." unique_id=537025041]
+collision_layer = 32
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Barreira Topo" unique_id=831645592]
 position = Vector2(319, -9)
@@ -38,6 +44,8 @@ shape = SubResource("RectangleShape2D_3umbc")
 
 [node name="Zona Perigo" type="Area2D" parent="." unique_id=102058015]
 position = Vector2(13, 497)
+collision_layer = 64
+collision_mask = 10
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Zona Perigo" unique_id=1350479385]
 position = Vector2(306, -3)

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://h5fv27j1ofkt"]
+
+[ext_resource type="Script" uid="uid://disunhln2rdr0" path="res://scripts/item.gd" id="1_76mu4"]
+[ext_resource type="Texture2D" uid="uid://251rvtfrc5di" path="res://sprites/Star.png" id="1_ys0gr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ys0gr"]
+radius = 13.152946
+
+[node name="Item" type="CharacterBody2D" unique_id=1914666016]
+position = Vector2(278, 2)
+collision_layer = 8
+collision_mask = 65
+script = ExtResource("1_76mu4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1620254761]
+texture = ExtResource("1_ys0gr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=971442462]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_ys0gr")

@@ -42,6 +42,16 @@ mov_inicio={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="Jogador"
+2d_physics/layer_2="Bola"
+2d_physics/layer_3="Blocos"
+2d_physics/layer_4="Item"
+2d_physics/layer_5="Tiro"
+2d_physics/layer_6="Paredes"
+2d_physics/layer_7="Zona Perigo"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

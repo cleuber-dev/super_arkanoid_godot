@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 @export var y_velocidade = -250
 @export var angulo = [-200,-250,250,300]
+@export var probabilidade_item = 0.3 # 30% chance de achar item
+@export var cena_item = preload("res://Scenes/item.tscn")
 
 func _physics_process(delta):
 	if Input.is_action_just_pressed("mov_inicio") and GameGerenciador.game_iniciar == false:
@@ -13,7 +15,14 @@ func _physics_process(delta):
 			var colisao_objeto = colisao.get_collider() # qual objeto está colidindo
 			if "Bloco" in colisao_objeto.name:
 				colisao_objeto.queue_free() # remove um nó da cena (bloco)
-		
+				spaw_item(colisao.get_position())
 func play_game():
 	GameGerenciador.game_iniciar = true
 	velocity = Vector2(angulo.pick_random(),y_velocidade)
+	
+func spaw_item(position_item : Vector2):
+	if randf() < probabilidade_item:
+		var item = cena_item.instantiate()
+		item.position = position_item
+		get_parent().add_child(item)
+	
