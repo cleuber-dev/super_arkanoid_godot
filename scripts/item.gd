@@ -9,7 +9,8 @@ func _physics_process(delta):
 	var colisao = move_and_collide(velocity * delta)
 	if colisao != null:
 		var colisao_objeto = colisao.get_collider()
-		if "Jogador" in colisao_objeto.name:
+		if colisao_objeto.name == "Jogador":
+			GameGerenciador.item_coletado.emit()
 			queue_free()
 		
 		

@@ -17,3 +17,8 @@ texture = ExtResource("1_k6dqt")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1424097154]
 position = Vector2(320, 395)
 shape = SubResource("RectangleShape2D_w43nc")
+
+[node name="IniciarTiro" type="Timer" parent="." unique_id=1001663580]
+wait_time = 0.4
+
+[connection signal="timeout" from="IniciarTiro" to="." method="_on_iniciar_tiro_novamente"]
