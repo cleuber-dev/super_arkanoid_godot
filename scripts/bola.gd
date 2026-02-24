@@ -1,9 +1,11 @@
 extends CharacterBody2D
 
-@export var y_velocidade = -250
+@export var y_velocidade = -190
 @export var angulo = [-200,-250,250,300]
 @export var probabilidade_item = 0.3 # 30% chance de achar item
 @export var cena_item = preload("res://Scenes/item.tscn")
+@onready var tempo_item: Timer = $TempoItem
+
 
 func _physics_process(delta):
 	if Input.is_action_just_pressed("mov_inicio") and GameGerenciador.game_iniciar == false:
@@ -22,7 +24,10 @@ func play_game():
 	
 func spaw_item(position_item : Vector2):
 	if randf() < probabilidade_item:
-		var item = cena_item.instantiate()
-		item.position = position_item
-		get_parent().add_child(item)
-	
+		if tempo_item.is_stopped():
+			
+			var item = cena_item.instantiate()
+			item.position = position_item
+			get_parent().add_child(item)
+			tempo_item.start()
+		

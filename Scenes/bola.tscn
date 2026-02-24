@@ -18,3 +18,7 @@ texture = ExtResource("1_17s4t")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=814013336]
 position = Vector2(320, 340)
 shape = SubResource("CircleShape2D_5mbwn")
+
+[node name="TempoItem" type="Timer" parent="." unique_id=719225172]
+wait_time = 10.0
+one_shot = true

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bv3w38dfi6hx7"]
+
+[ext_resource type="Script" uid="uid://pki0yiubjv2i" path="res://scripts/bala.gd" id="1_melus"]
+[ext_resource type="Texture2D" uid="uid://bere8d2maoacp" path="res://sprites/Shot.png" id="2_ugj5x"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0e362"]
+
+[node name="Bala" type="Area2D" unique_id=1592301894]
+position = Vector2(1, -2)
+collision_layer = 16
+collision_mask = 4
+script = ExtResource("1_melus")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=742190956]
+position = Vector2(318, 426)
+texture = ExtResource("2_ugj5x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=888545226]
+position = Vector2(318, 426)
+shape = SubResource("CircleShape2D_0e362")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
