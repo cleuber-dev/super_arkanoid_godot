@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://djbec4jvqxdtp"]
+
+[ext_resource type="Script" uid="uid://c5qrahfo61nnn" path="res://scripts/texto.gd" id="1_dpup5"]
+[ext_resource type="FontFile" uid="uid://c7yslakw1277k" path="res://fontes/Flatwheat-Regular.ttf" id="1_w1qg5"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dpup5"]
+font = ExtResource("1_w1qg5")
+font_size = 20
+font_color = Color(7.5559483, 7.5559483, 7.5559483, 1)
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 0.8156863)
+
+[node name="Control" type="Control" unique_id=1246257633]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_dpup5")
+
+[node name="TextoPontos" type="Label" parent="." unique_id=756381099]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 3.0
+offset_right = 210.0
+offset_bottom = 31.0
+text = "PONTOS : "
+label_settings = SubResource("LabelSettings_dpup5")
+
+[node name="TextoRecorde" type="Label" parent="." unique_id=446597858]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 1.0
+offset_right = 637.0
+offset_bottom = 29.0
+text = "RECORDE : "
+label_settings = SubResource("LabelSettings_dpup5")
+
+[node name="TextoVidas" type="Label" parent="." unique_id=675107301]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 451.0
+offset_right = 685.0
+offset_bottom = 479.0
+text = "VIDAS : "
+label_settings = SubResource("LabelSettings_dpup5")

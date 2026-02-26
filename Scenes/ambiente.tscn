@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://co62pb4j8lfwx" path="res://scripts/ambiente.gd" id="1_3umbc"]
 [ext_resource type="Texture2D" uid="uid://d3nit432u04i8" path="res://sprites/Background.png" id="1_chq8o"]
+[ext_resource type="PackedScene" uid="uid://djbec4jvqxdtp" path="res://Scenes/texto.tscn" id="3_2ylub"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_chq8o"]
 size = Vector2(20, 480)
@@ -57,6 +58,10 @@ debug_color = Color(0.96433884, 0.17063543, 0.22314301, 0.41960785)
 [node name="TempoReniciar" type="Timer" parent="." unique_id=618099760]
 wait_time = 2.398
 one_shot = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1477304952]
+
+[node name="Control" parent="CanvasLayer" unique_id=1246257633 instance=ExtResource("3_2ylub")]
 
 [connection signal="body_entered" from="Zona Perigo" to="." method="_on_zona_perigo_body_entered"]
 [connection signal="timeout" from="TempoReniciar" to="." method="_on_tempo_reniciar_timeout"]
