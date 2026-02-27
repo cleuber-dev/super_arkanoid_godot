@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://c74upwkiabsej" path="res://sprites/RedBlock.png" id="5_gw3gf"]
 [ext_resource type="Texture2D" uid="uid://n2vm675on7oq" path="res://sprites/BlueBlock.png" id="5_sl6av"]
 [ext_resource type="Texture2D" uid="uid://ccg3uv2318kgx" path="res://sprites/PurpleBlock.png" id="7_sl6av"]
+[ext_resource type="Texture2D" uid="uid://n728lilgq28y" path="res://sprites/GrayBlock.png" id="10_ds3y1"]
 
 [node name="Fase1" type="Node2D" unique_id=94867297]
 
@@ -16,64 +17,64 @@
 metadata/_edit_lock_ = true
 
 [node name="Jogador" parent="." unique_id=28412367 instance=ExtResource("2_efuq8")]
-position = Vector2(1, 39)
+position = Vector2(1, 72)
 
 [node name="Bola" parent="." unique_id=382259891 instance=ExtResource("3_gw3gf")]
-position = Vector2(0, 67)
+position = Vector2(0, 100)
 
 [node name="BlocosVermelhos" type="Node2D" parent="." unique_id=1759881805]
 
 [node name="Bloco" parent="BlocosVermelhos" unique_id=1107502130 instance=ExtResource("4_efuq8")]
-position = Vector2(0, 144)
+position = Vector2(0, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco" unique_id=1708691264]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco2" parent="BlocosVermelhos" unique_id=1227462236 instance=ExtResource("4_efuq8")]
-position = Vector2(80, 144)
+position = Vector2(80, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco2" unique_id=1446904778]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco3" parent="BlocosVermelhos" unique_id=756263731 instance=ExtResource("4_efuq8")]
-position = Vector2(160, 144)
+position = Vector2(160, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco3" unique_id=112248846]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco4" parent="BlocosVermelhos" unique_id=1501388890 instance=ExtResource("4_efuq8")]
-position = Vector2(240, 144)
+position = Vector2(240, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco4" unique_id=541887738]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco5" parent="BlocosVermelhos" unique_id=1794444390 instance=ExtResource("4_efuq8")]
-position = Vector2(320, 144)
+position = Vector2(320, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco5" unique_id=31704334]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco6" parent="BlocosVermelhos" unique_id=2097997743 instance=ExtResource("4_efuq8")]
-position = Vector2(400, 144)
+position = Vector2(400, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco6" unique_id=224392525]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco7" parent="BlocosVermelhos" unique_id=1434609800 instance=ExtResource("4_efuq8")]
-position = Vector2(480, 144)
+position = Vector2(480, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco7" unique_id=300011215]
 texture = ExtResource("5_gw3gf")
 centered = false
 
 [node name="Bloco8" parent="BlocosVermelhos" unique_id=495250546 instance=ExtResource("4_efuq8")]
-position = Vector2(560, 144)
+position = Vector2(560, 177)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVermelhos/Bloco8" unique_id=1764094595]
 texture = ExtResource("5_gw3gf")
@@ -82,56 +83,56 @@ centered = false
 [node name="BlocosRoxos" type="Node2D" parent="." unique_id=1799496581]
 
 [node name="Bloco9" parent="BlocosRoxos" unique_id=150351452 instance=ExtResource("4_efuq8")]
-position = Vector2(560, 120)
+position = Vector2(560, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco9" unique_id=699319146]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco10" parent="BlocosRoxos" unique_id=378662141 instance=ExtResource("4_efuq8")]
-position = Vector2(480, 120)
+position = Vector2(480, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco10" unique_id=555467466]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco11" parent="BlocosRoxos" unique_id=1629639940 instance=ExtResource("4_efuq8")]
-position = Vector2(400, 120)
+position = Vector2(400, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco11" unique_id=67672941]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco12" parent="BlocosRoxos" unique_id=897672998 instance=ExtResource("4_efuq8")]
-position = Vector2(320, 120)
+position = Vector2(320, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco12" unique_id=616354868]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco13" parent="BlocosRoxos" unique_id=752927850 instance=ExtResource("4_efuq8")]
-position = Vector2(240, 120)
+position = Vector2(240, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco13" unique_id=1344479713]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco14" parent="BlocosRoxos" unique_id=1743073956 instance=ExtResource("4_efuq8")]
-position = Vector2(160, 120)
+position = Vector2(160, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco14" unique_id=814379694]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco15" parent="BlocosRoxos" unique_id=601021878 instance=ExtResource("4_efuq8")]
-position = Vector2(80, 120)
+position = Vector2(80, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco15" unique_id=624966883]
 texture = ExtResource("7_sl6av")
 centered = false
 
 [node name="Bloco16" parent="BlocosRoxos" unique_id=1882020223 instance=ExtResource("4_efuq8")]
-position = Vector2(0, 120)
+position = Vector2(0, 153)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosRoxos/Bloco16" unique_id=311980339]
 texture = ExtResource("7_sl6av")
@@ -140,56 +141,56 @@ centered = false
 [node name="BlocosVerdes" type="Node2D" parent="." unique_id=751777404]
 
 [node name="Bloco17" parent="BlocosVerdes" unique_id=680800873 instance=ExtResource("4_efuq8")]
-position = Vector2(0, 96)
+position = Vector2(0, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco17" unique_id=1701233391]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco18" parent="BlocosVerdes" unique_id=1011161125 instance=ExtResource("4_efuq8")]
-position = Vector2(80, 96)
+position = Vector2(80, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco18" unique_id=1556372652]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco19" parent="BlocosVerdes" unique_id=1027269554 instance=ExtResource("4_efuq8")]
-position = Vector2(160, 96)
+position = Vector2(160, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco19" unique_id=684615410]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco20" parent="BlocosVerdes" unique_id=59728430 instance=ExtResource("4_efuq8")]
-position = Vector2(240, 96)
+position = Vector2(240, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco20" unique_id=1502054963]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco21" parent="BlocosVerdes" unique_id=1440786705 instance=ExtResource("4_efuq8")]
-position = Vector2(320, 96)
+position = Vector2(320, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco21" unique_id=1014992973]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco22" parent="BlocosVerdes" unique_id=356436779 instance=ExtResource("4_efuq8")]
-position = Vector2(400, 96)
+position = Vector2(400, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco22" unique_id=2078344456]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco23" parent="BlocosVerdes" unique_id=1304486087 instance=ExtResource("4_efuq8")]
-position = Vector2(480, 96)
+position = Vector2(480, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco23" unique_id=2017107562]
 texture = ExtResource("5_aw74n")
 centered = false
 
 [node name="Bloco24" parent="BlocosVerdes" unique_id=529607490 instance=ExtResource("4_efuq8")]
-position = Vector2(560, 96)
+position = Vector2(560, 129)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosVerdes/Bloco24" unique_id=460133880]
 texture = ExtResource("5_aw74n")
@@ -198,56 +199,56 @@ centered = false
 [node name="BlocosAzuis" type="Node2D" parent="." unique_id=66847021]
 
 [node name="Bloco25" parent="BlocosAzuis" unique_id=2023164360 instance=ExtResource("4_efuq8")]
-position = Vector2(560, 72)
+position = Vector2(560, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco25" unique_id=1791390345]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco26" parent="BlocosAzuis" unique_id=25898959 instance=ExtResource("4_efuq8")]
-position = Vector2(480, 72)
+position = Vector2(480, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco26" unique_id=1871585033]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco27" parent="BlocosAzuis" unique_id=1791262819 instance=ExtResource("4_efuq8")]
-position = Vector2(400, 72)
+position = Vector2(400, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco27" unique_id=509880066]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco28" parent="BlocosAzuis" unique_id=1860496277 instance=ExtResource("4_efuq8")]
-position = Vector2(320, 72)
+position = Vector2(320, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco28" unique_id=1277988293]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco29" parent="BlocosAzuis" unique_id=554077106 instance=ExtResource("4_efuq8")]
-position = Vector2(240, 72)
+position = Vector2(240, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco29" unique_id=430954940]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco30" parent="BlocosAzuis" unique_id=994690340 instance=ExtResource("4_efuq8")]
-position = Vector2(160, 72)
+position = Vector2(160, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco30" unique_id=2013910936]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco31" parent="BlocosAzuis" unique_id=52807362 instance=ExtResource("4_efuq8")]
-position = Vector2(80, 72)
+position = Vector2(80, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco31" unique_id=1794321118]
 texture = ExtResource("5_sl6av")
 centered = false
 
 [node name="Bloco32" parent="BlocosAzuis" unique_id=1328441978 instance=ExtResource("4_efuq8")]
-position = Vector2(0, 72)
+position = Vector2(0, 105)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAzuis/Bloco32" unique_id=2003065503]
 texture = ExtResource("5_sl6av")
@@ -256,57 +257,123 @@ centered = false
 [node name="BlocosAmarelos" type="Node2D" parent="." unique_id=264476420]
 
 [node name="Bloco33" parent="BlocosAmarelos" unique_id=1002430381 instance=ExtResource("4_efuq8")]
-position = Vector2(0, 48)
+position = Vector2(0, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco33" unique_id=1165571163]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco34" parent="BlocosAmarelos" unique_id=612750874 instance=ExtResource("4_efuq8")]
-position = Vector2(80, 48)
+position = Vector2(80, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco34" unique_id=2044621996]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco35" parent="BlocosAmarelos" unique_id=1837999341 instance=ExtResource("4_efuq8")]
-position = Vector2(160, 48)
+position = Vector2(160, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco35" unique_id=236564948]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco36" parent="BlocosAmarelos" unique_id=977632646 instance=ExtResource("4_efuq8")]
-position = Vector2(240, 48)
+position = Vector2(240, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco36" unique_id=345170526]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco37" parent="BlocosAmarelos" unique_id=974548884 instance=ExtResource("4_efuq8")]
-position = Vector2(320, 48)
+position = Vector2(320, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco37" unique_id=293263935]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco38" parent="BlocosAmarelos" unique_id=831855743 instance=ExtResource("4_efuq8")]
-position = Vector2(400, 48)
+position = Vector2(400, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco38" unique_id=1200127890]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco39" parent="BlocosAmarelos" unique_id=262221420 instance=ExtResource("4_efuq8")]
-position = Vector2(480, 48)
+position = Vector2(480, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco39" unique_id=584041408]
 texture = ExtResource("5_5p4kr")
 centered = false
 
 [node name="Bloco40" parent="BlocosAmarelos" unique_id=529834692 instance=ExtResource("4_efuq8")]
-position = Vector2(560, 48)
+position = Vector2(560, 81)
 
 [node name="Sprite2D" type="Sprite2D" parent="BlocosAmarelos/Bloco40" unique_id=1624784876]
 texture = ExtResource("5_5p4kr")
 centered = false
+
+[node name="BlocosResistentes" type="Node2D" parent="." unique_id=1869791137]
+
+[node name="Bloco" parent="BlocosResistentes" unique_id=561554425 instance=ExtResource("4_efuq8")]
+position = Vector2(0, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco" unique_id=1997767508]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco2" parent="BlocosResistentes" unique_id=1752126596 instance=ExtResource("4_efuq8")]
+position = Vector2(80, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco2" unique_id=1464824235]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco3" parent="BlocosResistentes" unique_id=1846835537 instance=ExtResource("4_efuq8")]
+position = Vector2(160, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco3" unique_id=943948405]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco4" parent="BlocosResistentes" unique_id=1712062915 instance=ExtResource("4_efuq8")]
+position = Vector2(240, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco4" unique_id=425313494]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco5" parent="BlocosResistentes" unique_id=909913422 instance=ExtResource("4_efuq8")]
+position = Vector2(320, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco5" unique_id=594106918]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco6" parent="BlocosResistentes" unique_id=909560256 instance=ExtResource("4_efuq8")]
+position = Vector2(400, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco6" unique_id=1958254917]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco7" parent="BlocosResistentes" unique_id=106807921 instance=ExtResource("4_efuq8")]
+position = Vector2(480, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco7" unique_id=67622415]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")
+
+[node name="Bloco8" parent="BlocosResistentes" unique_id=337030817 instance=ExtResource("4_efuq8")]
+position = Vector2(560, 56)
+resistencia_blocos = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco8" unique_id=230855481]
+position = Vector2(40, 12)
+texture = ExtResource("10_ds3y1")

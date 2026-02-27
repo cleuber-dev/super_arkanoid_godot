@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var y_velocidade = -250
+@export var y_velocidade = -280
 @export var angulo = [-200,-250,250,300]
 @export var probabilidade_item = 0.3 # 30% chance de achar item
 @export var cena_item = preload("res://Scenes/item.tscn")
@@ -16,9 +16,10 @@ func _physics_process(delta):
 			velocity = velocity.bounce(colisao.get_normal()) # define comportamento após colisãoo
 			var colisao_objeto = colisao.get_collider() # qual objeto está colidindo
 			if "Bloco" in colisao_objeto.name:
-				colisao_objeto.queue_free() # remove um nó da cena (bloco)
-				GameGerenciador.add_pontos(10)
-				spaw_item(colisao.get_position())
+				var destruir: bool = colisao_objeto._recebe_dano()
+				if destruir:
+					GameGerenciador.add_pontos(10)
+					spaw_item(colisao.get_position())
 func play_game():
 	GameGerenciador.game_iniciar = true
 	velocity = Vector2(angulo.pick_random(),y_velocidade)

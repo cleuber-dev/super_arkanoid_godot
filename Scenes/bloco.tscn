@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://bd5mho04o305n"]
 
+[ext_resource type="Script" uid="uid://dgqdlu0e6fhkg" path="res://scripts/bloco.gd" id="1_mtu4g"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gb5kq"]
 size = Vector2(80, 24)
 
 [node name="Bloco" type="StaticBody2D" unique_id=1002430381]
 collision_layer = 4
 collision_mask = 18
+script = ExtResource("1_mtu4g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1506015876]
 position = Vector2(40, 12)
