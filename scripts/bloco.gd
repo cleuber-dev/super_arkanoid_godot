@@ -6,7 +6,9 @@ extends StaticBody2D
 func _recebe_dano() -> bool:
 	resistencia_blocos -= 1
 	if resistencia_blocos <= 0:
-		queue_free()
+		get_parent().get_parent().call_deferred("checar_bloco")
+		get_parent().remove_child(self) # remove da estrutura
+		queue_free() # remove da memória
 		return true
 	else:
 		_dano_recebido()

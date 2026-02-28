@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://qqg25ocut56h"]
 
+[ext_resource type="Script" uid="uid://ccnvh47cnnfrm" path="res://scripts/fase_1.gd" id="1_2q620"]
 [ext_resource type="PackedScene" uid="uid://cojikgo044wop" path="res://Scenes/ambiente.tscn" id="1_cq7l2"]
 [ext_resource type="PackedScene" uid="uid://cuvf04rdevkdh" path="res://Scenes/jogador.tscn" id="2_efuq8"]
 [ext_resource type="PackedScene" uid="uid://dfimeoib67j2b" path="res://Scenes/bola.tscn" id="3_gw3gf"]
@@ -12,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://n728lilgq28y" path="res://sprites/GrayBlock.png" id="10_ds3y1"]
 
 [node name="Fase1" type="Node2D" unique_id=94867297]
+script = ExtResource("1_2q620")
 
 [node name="Ambiente" parent="." unique_id=1918847959 instance=ExtResource("1_cq7l2")]
 metadata/_edit_lock_ = true

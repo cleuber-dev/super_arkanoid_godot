@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
-@export var y_velocidade = -280
+@export var y_velocidade = -300
 @export var angulo = [-200,-250,250,300]
-@export var probabilidade_item = 0.3 # 30% chance de achar item
+@export var probabilidade_item = 0.25 # 25% chance de achar item
 @export var cena_item = preload("res://Scenes/item.tscn")
 @onready var tempo_item: Timer = $TempoItem
 

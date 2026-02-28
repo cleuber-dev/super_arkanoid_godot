@@ -18,4 +18,7 @@ func _on_tempo_reniciar_timeout():
 	GameGerenciador.res_vidas()
 	GameGerenciador.res_pontos()
 	GameGerenciador.game_iniciar = false
-	get_tree().reload_current_scene() # reinicia a cena
+	GameGerenciador.fase_atual = 0
+	GameGerenciador.mudar_fase()
+	
+	# get_tree().reload_current_scene() reinicia a cena
