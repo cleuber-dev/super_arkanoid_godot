@@ -4,9 +4,7 @@ func checar_bloco():
 	for group in get_children():
 		for child in group.get_children():
 			if child.name.contains("Bloco"):
-				print("Existem blocos!")
 				return true
-	print("Nenhum bloco")
 	passa_fase()
 
 func passa_fase():

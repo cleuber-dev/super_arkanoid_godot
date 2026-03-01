@@ -2,7 +2,11 @@
 
 [ext_resource type="Script" uid="uid://co62pb4j8lfwx" path="res://scripts/ambiente.gd" id="1_3umbc"]
 [ext_resource type="Texture2D" uid="uid://d3nit432u04i8" path="res://sprites/Background.png" id="1_chq8o"]
+[ext_resource type="Shader" uid="uid://b0v8t8vp3l4kv" path="res://shaders/ambiente.gdshader" id="2_dxupj"]
 [ext_resource type="PackedScene" uid="uid://djbec4jvqxdtp" path="res://Scenes/texto.tscn" id="3_2ylub"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qepj7"]
+shader = ExtResource("2_dxupj")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_chq8o"]
 size = Vector2(20, 480)
@@ -17,6 +21,8 @@ size = Vector2(680, 26)
 script = ExtResource("1_3umbc")
 
 [node name="Plano de Fundo" type="Sprite2D" parent="." unique_id=1249143360]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_qepj7")
 position = Vector2(-1, 1)
 texture = ExtResource("1_chq8o")
 centered = false
