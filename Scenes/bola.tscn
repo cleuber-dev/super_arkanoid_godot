@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://diuhygs72uoi6" path="res://scripts/bola.gd" id="1_5mbwn"]
 [ext_resource type="Texture2D" uid="uid://dghieind88q2k" path="res://sprites/Ball.png" id="1_17s4t"]
+[ext_resource type="AudioStream" uid="uid://cmm30by6ltxj6" path="res://sounds/pong.ogg" id="3_p4edv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_5mbwn"]
 radius = 12.369317
@@ -22,3 +23,6 @@ shape = SubResource("CircleShape2D_5mbwn")
 [node name="TempoItem" type="Timer" parent="." unique_id=719225172]
 wait_time = 10.0
 one_shot = true
+
+[node name="AudioColisao" type="AudioStreamPlayer2D" parent="." unique_id=704365358]
+stream = ExtResource("3_p4edv")

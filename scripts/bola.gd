@@ -5,7 +5,7 @@ extends CharacterBody2D
 @export var probabilidade_item = 0.25 # 25% chance de achar item
 @export var cena_item = preload("res://Scenes/item.tscn")
 @onready var tempo_item: Timer = $TempoItem
-
+@onready var audio_colisao: AudioStreamPlayer2D = $AudioColisao
 
 func _physics_process(delta):
 	if Input.is_action_just_pressed("mov_inicio") and GameGerenciador.game_iniciar == false:
@@ -13,6 +13,7 @@ func _physics_process(delta):
 	if GameGerenciador.game_iniciar == true:
 		var colisao = move_and_collide(velocity*delta)
 		if colisao != null:
+			audio_colisao.play()
 			velocity = velocity.bounce(colisao.get_normal()) # define comportamento após colisãoo
 			var colisao_objeto = colisao.get_collider() # qual objeto está colidindo
 			if "Bloco" in colisao_objeto.name:

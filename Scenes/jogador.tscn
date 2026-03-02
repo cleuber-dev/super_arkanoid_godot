@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cne881qb81bvu" path="res://sprites/Player.png" id="1_k6dqt"]
 [ext_resource type="Script" uid="uid://b7pu25iqvmlh1" path="res://scripts/jogador.gd" id="1_w43nc"]
+[ext_resource type="AudioStream" uid="uid://cexjyx5gxhs21" path="res://sounds/shoot.wav" id="3_4mg0t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w43nc"]
 size = Vector2(100, 24)
@@ -20,5 +21,9 @@ shape = SubResource("RectangleShape2D_w43nc")
 
 [node name="IniciarTiro" type="Timer" parent="." unique_id=1001663580]
 wait_time = 0.4
+
+[node name="AudioTiro" type="AudioStreamPlayer2D" parent="." unique_id=877287414]
+stream = ExtResource("3_4mg0t")
+volume_db = -15.0
 
 [connection signal="timeout" from="IniciarTiro" to="." method="_on_iniciar_tiro_novamente"]

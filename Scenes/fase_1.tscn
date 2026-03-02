@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://n2vm675on7oq" path="res://sprites/BlueBlock.png" id="5_sl6av"]
 [ext_resource type="Texture2D" uid="uid://ccg3uv2318kgx" path="res://sprites/PurpleBlock.png" id="7_sl6av"]
 [ext_resource type="Texture2D" uid="uid://n728lilgq28y" path="res://sprites/GrayBlock.png" id="10_ds3y1"]
+[ext_resource type="AudioStream" uid="uid://kvmi6u4r2vk3" path="res://sounds/level1.ogg" id="12_14sx1"]
 
 [node name="Fase1" type="Node2D" unique_id=94867297]
 script = ExtResource("1_2q620")
@@ -379,3 +380,7 @@ resistencia_blocos = 2
 [node name="Sprite2D" type="Sprite2D" parent="BlocosResistentes/Bloco8" unique_id=230855481]
 position = Vector2(40, 12)
 texture = ExtResource("10_ds3y1")
+
+[node name="AudioFundo" type="AudioStreamPlayer2D" parent="." unique_id=1498756583]
+stream = ExtResource("12_14sx1")
+autoplay = true

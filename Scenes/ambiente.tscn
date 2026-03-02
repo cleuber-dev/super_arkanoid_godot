@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d3nit432u04i8" path="res://sprites/Background.png" id="1_chq8o"]
 [ext_resource type="Shader" uid="uid://b0v8t8vp3l4kv" path="res://shaders/ambiente.gdshader" id="2_dxupj"]
 [ext_resource type="PackedScene" uid="uid://djbec4jvqxdtp" path="res://Scenes/texto.tscn" id="3_2ylub"]
+[ext_resource type="AudioStream" uid="uid://b6upffn05gqdt" path="res://sounds/death.wav" id="5_qepj7"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qepj7"]
 shader = ExtResource("2_dxupj")
@@ -68,6 +69,10 @@ one_shot = true
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1477304952]
 
 [node name="Control" parent="CanvasLayer" unique_id=1246257633 instance=ExtResource("3_2ylub")]
+
+[node name="AudioZona" type="AudioStreamPlayer2D" parent="." unique_id=221672479]
+stream = ExtResource("5_qepj7")
+volume_db = -15.0
 
 [connection signal="body_entered" from="Zona Perigo" to="." method="_on_zona_perigo_body_entered"]
 [connection signal="timeout" from="TempoReniciar" to="." method="_on_tempo_reniciar_timeout"]

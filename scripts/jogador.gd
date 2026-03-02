@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @export var velocidade = 400 # velocidade do player
 @onready var iniciar_tiro: Timer = $IniciarTiro
+@onready var audio_tiro: AudioStreamPlayer2D = $AudioTiro
 var cena_bala = preload("res://Scenes/bala.tscn")
 var max_bala: int = 10
 var quant_bala: int = 0
@@ -20,6 +21,7 @@ func _physics_process(delta):
 	move_and_collide(velocity * delta) # move o objeto e detecta colisões
 
 func ativar_tiro():
+	audio_tiro.play()
 	var tiro_central = cena_bala.instantiate()
 	get_parent().add_child(tiro_central)
 	tiro_central.global_position.x = global_position.x

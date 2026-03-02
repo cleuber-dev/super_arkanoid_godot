@@ -1,9 +1,11 @@
 extends Node2D
 
 @onready var tempo_reniciar: Timer = $TempoReniciar
+@onready var audio_zona: AudioStreamPlayer2D = $AudioZona
 
 func _on_zona_perigo_body_entered(body: Node2D):
 	if body.name == "Bola":
+		audio_zona.play()
 		if GameGerenciador.vidas > 1:
 			GameGerenciador.vidas -= 1
 			body.resetar_posicao()		
